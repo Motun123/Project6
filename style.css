@@ -1,16 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Felipa&family=Niconne&display=swap');
 
 body{
-    font-family: felipa;
-    background-color: rgb(226, 225, 223);
-    
-    
-    
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgb(245, 242, 242);
 }
 
 .logo{
     font-family: Niconne;
 }
+
+.icon{
+    right: 50px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    display: none;
+    color: rgb(192, 189, 189);
+
+    }
 
 header{
     display: flex;
@@ -25,7 +31,7 @@ header{
 ul{
     display: flex;
     justify-content: space-between;
-    gap: 5px;
+    gap: 30px;
     list-style: none;
 }
 
@@ -38,7 +44,7 @@ ul a{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 5px;
+    gap: 30px;
 }
 
 
@@ -52,16 +58,15 @@ ul a{
     background-blend-mode: multiply;
     color: rgb(255, 255, 255);
     border-radius: 30px;
-    padding-block-end: 100px;
+    padding-block: 10px 100px;
     padding-inline: 30px;
-    padding-block-start: 10px;
 }
 
 .fa-star{
     color: gold;
 }
 .hero button{
-    background-color: yellow;
+    background-color: gold;
     padding: 10px 30px;
     border-radius: 10px;
     font-family: felipa;
@@ -70,11 +75,13 @@ ul a{
 .section-one{
     width: 40rem;
     margin-block-start: 7rem;
-    font-size: 2rem;
+    font-size: 1.5rem;
 }
 
-.booking-btn{
-    background-color: aqua;
+.star-rating{
+    font-weight: 100;
+    font-style: italic;
+    font-size: small;
 
 }
     
@@ -97,14 +104,13 @@ ul a{
 }
 
 .product-list img{
-    max-inline-size: 100%;
+    max-width: 100%;
     height: auto;
     background-color:lightgrey;
     border-radius: 20px;
     margin-block-end: 10px;
     padding-block: 3rem 5rem;
     display: block;
-    align-items: center;
 }
 
 .writing{
@@ -124,7 +130,7 @@ ul a{
 
 .item-box .fa-cart-shopping{
     position: absolute;
-    bottom: 10px;
+    top: 10px;
     right: 15px;
     width: auto;
     background-color: white;
@@ -144,7 +150,8 @@ ul a{
     
 .product-flex{
     display: flex;
-    gap: 10px;
+    justify-content: space-between;
+    gap: 20px;
 }
 
 .item-info{
@@ -191,6 +198,7 @@ ul a{
     background-color: rgb(34, 33, 33);
     padding: 30px 10px;
     margin-block: 10px;
+    border-radius: 10px;
 
 }
 
@@ -207,8 +215,11 @@ ul a{
 
 .trainers-detail img{
     max-inline-size: 30%;
-    margin-inline-start: 70%;
-    
+}
+
+.trainer-flex{
+    display: flex;
+    justify-content: space-between;
 }
 
 .booking{
@@ -218,10 +229,13 @@ ul a{
 }
 
 .inner-booking{
+    width: 100%;
     background-color: rgb(89, 116, 89);
     color: white;
     padding: 10px 20px;
     border-radius: 10px;
+    text-align: center;
+
     
 }
 
@@ -236,7 +250,7 @@ ul a{
 }
 
 .meet-trainer{
-    background-color: rgb(245, 242, 242);
+    background-color: white;
     padding: 10px 30px;
     margin-block: 20px;
     border-radius: 10px;
@@ -244,27 +258,21 @@ ul a{
     padding-block-end: 20px;
 }
 
-.meet-our-trainer h2{
-    width: 40px;
-}
-
-
 
 .meet-trainer img{
-    max-inline-size: 50%;
+    max-inline-size: 80%;
     height: auto;
     aspect-ratio: 1/1;
     object-fit: contain;
-    margin-inline-start: 25%;
+    margin-inline-start: 10%;
 }
 
 .trainer-info{
     position: absolute;
     bottom: 10%;
-    left: 37%;
+    left: 30%;
     width: 30%;
     color: white;
-    font-size: 0.7rem;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
@@ -318,21 +326,56 @@ footer{
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 425px) {
+    body{
+        font-size: 0.6rem;
+    }
+
+    
+
     .section-one{
-        font-size: 1rem;
-        width:20rem;
+        font-size: 0.5rem;
+        width:10rem;
         margin-block: 50px;
     }
+
+    .section-one h1,
+    .section-one p{
+        width: 15rem;
+
+    }
+
+    .hero button{
+        font-size: 0.5rem;
+        padding: 5px 10px;
+        border-radius: 10px;
+        font-family: felipa;
+    }
+
     header{
         justify-content: space-between;
         font-size: 0.5rem;
-        gap: 20px;
+        gap: 5px;
+    }
+
+    ul{
+        gap: 5px;
+    }
+
+    .nav-right{
+        gap: 5px;
     }
 
     .hero{
         padding-block-end: 30px;
     }
+
+    .star-rating{
+        font-weight: 100;
+        font-style: italic;
+        font-size: 0.5rem;
+
+}
 
     .product-flex{
         flex-direction: column;
@@ -346,12 +389,19 @@ footer{
         display: block;
     }
 
+    .trainer-info{
+        left: 32%;
+        width: 20%;
+        font-size: 0.5rem;
+    }
+
     .booking{
         flex-direction: column;
     }
 
     .inner-footer{
         flex-direction: column;
+        text-align: center;
     }
 
     .product-list,
@@ -359,7 +409,44 @@ footer{
     .trainer,
     .meet-trainer,
     .faq{
-    margin-inline: 30px;
-
-
+        margin-inline: 20px;
+    }
 }
+
+@media (min-width: 2560px) {
+    .icon{
+        display: nonee;
+    }
+
+    .item-box img{
+        padding-inline: 0;
+        margin-inline: 0;
+        width: 1500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .inner-booking{
+        padding: 10px 2px;
+    }
+
+    nav ul,
+    .nav-right{
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: rgb(179, 109, 23);
+        flex-direction: column;
+        align-items: center;
+        display: none;
+
+
+    }
+
+
+    .icon{
+        display: inline-flex;
+    }
+
+   
